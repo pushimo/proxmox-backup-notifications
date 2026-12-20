@@ -1,0 +1,9 @@
+# Proxmox VE > Datacenter > Notifications > Notification Matchers > Add
+
+General           Matcher Name = backups
+Match Rules       select "All rules match" > Add
+                  Node type = Match Field, Field = type, Value = vzdump
+Targets to Notify tick "pushimo"
+
+# Only failed backups? Add a second rule in the same matcher:
+#                 Node type = Match Severity, Severities to Match = Error

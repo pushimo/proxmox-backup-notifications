@@ -1,0 +1,6 @@
+{
+  "source": "Proxmox",
+  "title": "{{#if (eq fields.type "vzdump")}}{{#if (eq severity "error")}}Backup failed{{else}}Backup OK{{/if}} on {{ fields.hostname }}{{else}}{{ escape title }}{{/if}}",
+  "message": "{{ escape title }}",
+  "priority": "{{#if (eq severity "error")}}high{{else}}normal{{/if}}"
+}

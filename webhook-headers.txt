@@ -1,0 +1,12 @@
+# Proxmox VE > Datacenter > Notifications > Add > Webhook
+# "Headers": click "Add Header" twice. Left box = name, right box = value.
+
+Content-Type     application/json
+Authorization    Bearer {{ secrets.key }}
+
+# "Secrets": click "Add Secret" once.
+
+key              pak_live_YOUR_KEY
+
+# Type {{ secrets.key }} exactly like that. Proxmox puts your key there when it sends,
+# and keeps the key itself in /etc/pve/priv/notifications.cfg (root only).
